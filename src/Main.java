@@ -6,9 +6,72 @@ public class Main {
 
         Scanner input = new Scanner(System.in);
         StringBuilder str = new StringBuilder();
+        //
+        System.out.println("Enter the Digit ");
+        int gyv = input.nextInt();
+        int reve = 0;
+        int reve_changed= reve ;
+        while (gyv !=0 && reve_changed >=0)
+        {
+            reve_changed=gyv % 10;
+                        gyv=gyv/10;
+            System.out.print(reve_changed);
+        }
+
+        System.out.println();
 
 
-System.out.println("check number");
+
+
+        // large and small number if you want exit -55
+        System.out.println("Enter the number");
+        int large_user= input.nextInt();
+        int updtated_min = large_user; //53
+        int updated_max= large_user; // 53
+
+
+        while( true ){
+            System.out.println("Enter the number");
+            large_user=input.nextInt();
+            if(large_user == -55){
+                // 60
+                break;
+            }
+            if(large_user >= updated_max ) {
+                 updated_max= large_user;
+            }
+            else if(large_user < updtated_min){
+                updtated_min=large_user;
+            }
+
+
+        }
+        System.out.println("the large number : "+updated_max);
+        System.out.println("the minmum number : "+updtated_min);
+
+        input.nextLine();
+        System.out.println("Detrmine by the user a in java bootcamps ");
+        String jvjv = input.nextLine();
+        int count =0;
+        int updated_cou=count;
+        for (int i=0; i < jvjv.length(); i++){
+            if(jvjv.charAt(i) =='a'){
+                updated_cou++;
+            }
+        }
+        System.out.println("Number of a : "+updated_cou);
+
+
+
+
+
+
+
+
+
+
+
+        System.out.println("check number");
         int test = input.nextInt();
         if (test>0){
             System.out.println("number is positive");
